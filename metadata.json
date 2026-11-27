@@ -1,0 +1,6 @@
+{
+  "name": "ZYARO",
+  "description": "ZYARO — Premium performance sportswear engineered for men and women. Shop technical t-shirts, pants, shorts, bags, and compression wear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
